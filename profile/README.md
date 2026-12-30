@@ -19,7 +19,7 @@ We are so passionate about the internet that we were born and operate 100% digit
 
 ## 📫 Connect with Us
 
-* **Official Website:** [linknacional.com.br](https://www.linknacional.com/)
+* **Official Website:** [linknacional.com](https://www.linknacional.com/)
 * **Company Info:** [About Us](https://www.linknacional.com/companhia/)
 * **Support & Contact:** [Customer Service](https://www.linknacional.com/atendimento)
 * **Phone & WhatsApp:** +55 (11) 3522-3406
